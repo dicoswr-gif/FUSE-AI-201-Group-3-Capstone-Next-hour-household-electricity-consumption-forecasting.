@@ -1,1 +1,10 @@
-# FUSE-AI-201-Group-3-Capstone-Next-hour-household-electricity-consumption-forecasting.
+# Group 3 | Household electricity forecasting — public demo
+FUSE AI-201, Module 6. Historical UCI replay for educational use only. No utility connection or production claims.
+## Deploy to Render
+Upload the extracted files and folders to a GitHub repository, preserving their structure. Create a Render Web Service using that repository, Docker runtime, main branch, root directory blank, Dockerfile ./Dockerfile, health check /health. Select Free if available and appropriate. Do not set PORT manually. Open the assigned HTTPS service URL. Use the three preset scenarios and Test missing value. Check /health, /docs and /monitor.
+## Local verification
+Python 3.13: `python -m pip install -r requirements.txt`, `python test_cloud.py`, then `python -m uvicorn app:app --host 127.0.0.1 --port 8000`. Open http://127.0.0.1:8000.
+## Scope and safeguards
+The original Module 6 demo_v2 model and feature code are retained. This cloud variant only accepts the three bundled historical histories, rejects invalid inputs, and limits declared request size. It does not accept arbitrary new meter histories. This is not an authenticated or hardened production service. Free Render storage is ephemeral; operational counters reset on restart. No private household data, passwords, group member documents, raw dataset, or original log DB are included. Do not submit private meter readings. Stop/suspend the service after assessment if no longer needed. The historical benchmark in evidence/run.json is unchanged; cloud latency and request counts must be measured separately after deployment. Docker and external deployment require verification on the host.
+## Dataset attribution
+Hebrail, G., & Berard, A. Individual Household Electric Power Consumption [Dataset]. UCI Machine Learning Repository, CC BY 4.0. https://doi.org/10.24432/C58K54. Public historical data from one household in France. The demo cases are selected real historical windows, not Ethiopian grid data. Deliberate invalid requests and the +30% drift stress test are simulated.
