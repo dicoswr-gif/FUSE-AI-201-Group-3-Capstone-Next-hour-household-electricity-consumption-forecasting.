@@ -1,0 +1,151 @@
+{
+  "model_version": "v2-demo",
+  "source_sha256": "9f84b46ade8a2d8e1286ec4b2b6c2987a45a755c59f263be3b3b3d10dfbda3ff",
+  "model_sha256": "d26e029481b8d351d40a5d17f34a81f2f07dbe9a5c47ac53ba60dab35954be7b",
+  "sklearn": "1.8.0",
+  "params": {
+    "max_iter": 250,
+    "learning_rate": 0.05,
+    "max_leaf_nodes": 25,
+    "l2_regularization": 0.2,
+    "random_state": 42,
+    "early_stopping": false
+  },
+  "features": [
+    "Global_active_power",
+    "Global_reactive_power",
+    "Voltage",
+    "Global_intensity",
+    "Sub_metering_1",
+    "Sub_metering_2",
+    "Sub_metering_3",
+    "gap_lag_1",
+    "gap_lag_2",
+    "gap_lag_3",
+    "gap_lag_6",
+    "gap_lag_12",
+    "gap_lag_24",
+    "gap_lag_48",
+    "gap_lag_168",
+    "gap_roll_mean_3",
+    "gap_roll_std_3",
+    "gap_roll_mean_6",
+    "gap_roll_std_6",
+    "gap_roll_mean_12",
+    "gap_roll_std_12",
+    "gap_roll_mean_24",
+    "gap_roll_std_24",
+    "gap_roll_mean_168",
+    "gap_roll_std_168",
+    "gap_diff_1",
+    "gap_diff_24",
+    "hour",
+    "dayofweek",
+    "is_weekend",
+    "month",
+    "dayofyear",
+    "hour_sin",
+    "hour_cos",
+    "dow_sin",
+    "dow_cos",
+    "month_sin",
+    "month_cos"
+  ],
+  "counts": {
+    "raw": 2075259,
+    "hourly": 34589,
+    "complete_hourly": 34085,
+    "train": 16055,
+    "validation": 3264,
+    "test": 3764
+  },
+  "validation": {
+    "MAE": 0.3583565164561213,
+    "RMSE": 0.5061704924811964,
+    "R2": 0.6657196815151014
+  },
+  "validation_persistence": {
+    "MAE": 0.44767847222222223,
+    "RMSE": 0.6666739916979114,
+    "R2": 0.4201119160544341
+  },
+  "test": {
+    "MAE": 0.2990170139839608,
+    "RMSE": 0.44256783976824404,
+    "R2": 0.6216304989940105
+  },
+  "test_persistence": {
+    "MAE": 0.39083413035777537,
+    "RMSE": 0.59139288620435,
+    "R2": 0.3243704887978146
+  },
+  "test_v1_same_subset": {
+    "MAE": 0.2971931858516591,
+    "RMSE": 0.4389736817801747,
+    "R2": 0.6277511322139762
+  },
+  "thresholds_kw": [
+    0.3393666666666667,
+    1.5868666666666666
+  ],
+  "subgroups": [
+    {
+      "period": "18\u201321",
+      "size": 628,
+      "mean": 0.44546464546557596
+    },
+    {
+      "period": "other hours",
+      "size": 3136,
+      "mean": 0.2696901285979741
+    }
+  ],
+  "scenarios": {
+    "Low demand": {
+      "actual": 0.3007666666666667,
+      "origin": "2010-08-11 14:00:00",
+      "expected": 0.2712761896178191
+    },
+    "Typical / borderline": {
+      "actual": 1.5805,
+      "origin": "2010-11-16 08:00:00",
+      "expected": 1.5869907551129234
+    },
+    "High demand": {
+      "actual": 1.7934666666666668,
+      "origin": "2010-05-02 17:00:00",
+      "expected": 1.7860285378055234
+    }
+  },
+  "training_ranges": {
+    "Global_active_power": [
+      0.12400000000000001,
+      6.333666666666667
+    ],
+    "Global_reactive_power": [
+      0.021033333333333334,
+      0.7743333333333333
+    ],
+    "Voltage": [
+      228.5065,
+      251.90200000000002
+    ],
+    "Global_intensity": [
+      0.5033333333333333,
+      27.013333333333332
+    ],
+    "Sub_metering_1": [
+      0.0,
+      2902.0
+    ],
+    "Sub_metering_2": [
+      0.0,
+      2786.0
+    ],
+    "Sub_metering_3": [
+      0.0,
+      1227.0
+    ]
+  },
+  "run_id": "group3-m6-v2-causal-replay"
+}

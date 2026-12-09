@@ -1,0 +1,15 @@
+{
+  "observed_historical": {
+    "reference_n": 16055,
+    "comparison_n": 3764,
+    "reference_mean": 1.0714832367902003,
+    "comparison_mean": 0.9530379737867516,
+    "KS_D": 0.08593313500252021,
+    "p": 4.8833520770444485e-20
+  },
+  "simulated_30pct_increase": {
+    "comparison_mean": 1.2389493659227773,
+    "KS_D": 0.2586301373036563,
+    "p": 2.295152094785907e-180
+  }
+}
